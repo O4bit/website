@@ -45,12 +45,18 @@ export default defineConfig({
         preset: process.env.NITRO_PRESET ?? 'netlify', // Use 'netlify' preset for deployment
     },
     extensions: ['mdx'],
-    vite: {
+    vite: ({ router }) => ({
+        resolve:
+            router !== 'client'
+                ? {
+                      conditions: ['solid', 'node', 'import', 'require'],
+                  }
+                : undefined,
         customLogger,
         ssr: {
             resolve: {
                 conditions: ['solid', 'node', 'import', 'require'],
-                externalConditions: ['solid'],
+                externalConditions: ['solid', 'node'],
             },
         },
         build: {
@@ -140,5 +146,5 @@ export default defineConfig({
                 })()
             ),
         },
-    },
+    }),
 });

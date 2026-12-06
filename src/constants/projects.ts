@@ -20,9 +20,9 @@ const Projects = [
         height: '131px',
     },
     {
-        name: 'StarustAPI',
-        description: 'StarustAPI is a Discord Bot with various quirks and features.',
-        href: 'https://github.com/O4bit/starustAPI',
+        name: 'AsteriaAPI',
+        description: 'Asteria API fetches data from NASAs APOD API and is the Project Asteria backend',
+        href: 'https://github.com/O4bit/na',
         image: '/assets/images/projects/starust.png',
         hint: 'View repository',
         width: '130px',
@@ -30,7 +30,7 @@ const Projects = [
     },
     {
         name: 'Project Asteria',
-        description: 'Discover space right from your phone with astronomy pictures with the Project Asteria app.',
+        description: 'Discover space right from your phone with the Project Asteria app.',
         href: 'https://f-droid.org/en/packages/space.o4bit.projectasteria.foss/',
         image: '/assets/images/projects/ic_launcher-playstore.png',
         hint: 'View on F-Droid',

@@ -80,44 +80,6 @@
   display: block;
 }
 
-.SkillItem {
-  flex: 1;
-
-  & > .SkillContainer {
-    --interaction-glow: var(--surface-highest);
-
-    background-color: var(--surface-low-high-opacity, var(--surface-low));
-    color: var(--neutral-high);
-    border-radius: var(--radius-medium);
-    padding: var(--gap-small);
-    outline: var(--line-style) var(--surface-medium);
-
-    -webkit-backdrop-filter: blur(10px) saturate(140%);
-    backdrop-filter: blur(10px) saturate(140%);
-
-    text-decoration: none;
-    white-space: nowrap;
-    justify-content: center;
-
-    &:where(:hover, :focus-visible) {
-      background-color: var(--surface-medium-high-opacity, var(--surface-medium));
-      outline-color: var(--surface-high);
-    }
-
-    & > .SkillIcon {
-      width: var(--size-relative-medium);
-      height: var(--size-relative-medium);
-      object-fit: contain;
-    }
-
-    /* Larger Kotlin icon for better visibility */
-    & > .SkillIcon[src$="kotlin.png"] {
-      width: calc(var(--size-relative-medium) * 1.0);
-      height: calc(var(--size-relative-medium) * 1.0);
-    }
-  }
-}
-
 .JSXHeadingStart,
 .JSXHeadingEnd {
   font-size: 2.25rem;

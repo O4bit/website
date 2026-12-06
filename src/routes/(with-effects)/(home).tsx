@@ -3,7 +3,6 @@ import { type Component, For } from 'solid-js'
 
 import { Column, Page, Row, Section } from '~/components/Page'
 import ProjectCard from '~/components/ProjectCard'
-import Touchable from '~/components/Touchable'
 import { LinkButton, LinkIconButton } from '~/components/buttons'
 import LastFmWidget from '~/components/widgets/LastFmWidget'
 
@@ -12,7 +11,6 @@ import IconMail from '~/assets/icons/mail.svg'
 
 import { BirthDate } from '~/constants/events'
 import Projects from '~/constants/projects'
-import Skills from '~/constants/skills'
 import Socials from '~/constants/socials'
 import { getAge } from '~/utils'
 
@@ -122,42 +120,6 @@ export default (() => {
                 <p aria-hidden="true" class={styles.JSXHeadingEnd}>
                     &lt;/Projects&gt;
                 </p>
-            </Section>
-            <Section gap="xs">
-                <Column gap="none">
-                    <h2>Skillset</h2>
-                    <p>These are some of the technologies I know and use regularly.</p>
-                </Column>
-                <Row as="ul" data-no-marker="true" wrap gap="xs">
-                    <For each={Skills}>
-                        {skill => (
-                            <li class={styles.SkillItem}>
-                                <Touchable
-                                    as={Row}
-                                    asProps={{
-                                        gap: 'xs',
-                                        as: 'a',
-                                        href: skill.link,
-                                        target: '_blank',
-                                        rel: 'noreferrer',
-                                    }}
-                                    class={styles.SkillContainer}
-                                    centerVertical
-                                >
-                                    <img
-                                        aria-hidden="true"
-                                        class={styles.SkillIcon}
-                                        draggable="false"
-                                        src={skill.icon}
-                                        loading="lazy"
-                                        alt={`${skill.name} logo`}
-                                    />
-                                    <span>{skill.name}</span>
-                                </Touchable>
-                            </li>
-                        )}
-                    </For>
-                </Row>
             </Section>
             <Section>
                 <Column gap="none">

@@ -3,9 +3,10 @@ import { type Component, type JSX, Show, Suspense, createSignal, onCleanup, onMo
 import { format } from 'timeago.js'
 
 import BottomBanner from '../BottomBanner'
+import DelayedVideoOverlay from '../DelayedVideoOverlay'
 import NavDock from '../NavDock'
-import StarryNight from '../effects/StarryNight'
 import { Button } from '../buttons/Button'
+import StarryNight from '../effects/StarryNight'
 
 import { Birthday, BirthdayLocale } from '~/constants/events'
 
@@ -146,6 +147,7 @@ const GlobalLayout: Component<{ children: JSX.Element }> = props => {
                     </p>
                 </BottomBanner>
             </Show>
+            <DelayedVideoOverlay />
         </ConfettiContext.Provider>
     )
 }

@@ -19,6 +19,7 @@
   transition-property: background-color;
 
   & > img {
+    border-radius: var(--radius-medium);
     transition: transform var(--duration-long) var(--easing);
     width: 8rem;
     height: 8rem;

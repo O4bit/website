@@ -6,3 +6,9 @@
 [build.environment]
   NODE_VERSION = "22"
   BUN_VERSION  = "1.3.14"
+
+[[redirects]]
+  from = "https://orbitthedev.netlify.app/*"
+  to = "https://o4bit.dev/:splat"
+  status = 301
+  force = true

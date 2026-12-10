@@ -27,7 +27,14 @@ export default (() => {
                 name="description"
                 content={`Big tech enthusiast, Software dev and sometimes a DJ. I mostly do android projects in kotlin specifically but, I also know my way around Backend systems.`}
             />
-            <Meta property="og:image" content="/assets/og/o4bit.png" />
+            <Meta property="og:type" content="website" />
+            <Meta property="og:url" content="https://o4bit.dev/" />
+            <Meta property="og:title" content="Orbit (O4bit)" />
+            <Meta
+                property="og:description"
+                content="Big tech enthusiast, Software dev and sometimes a DJ. I mostly do android projects in kotlin specifically but, I also know my way around Backend systems."
+            />
+            <Meta property="og:image" content="https://o4bit.dev/assets/og/o4bit.png" />
             <Meta property="og:image:width" content="500" />
             <Meta property="og:image:height" content="500" />
             <Meta property="og:image:type" content="image/png" />

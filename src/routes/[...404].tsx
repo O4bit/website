@@ -14,7 +14,7 @@ import sharedStyles from '~/styles/shared.module.css'
 
 const FourOhFourPage: Component<{ withoutDocTitle?: boolean }> = props => (
     <Page noCrawl noSetCanonical>
-        <Link rel="canonical" href="https://orbit.deepspaceproductions.net" />
+        <Link rel="canonical" href="https://o4bit.dev/" />
         <Show when={!props.withoutDocTitle}>
             <Title>404 • Orbit (Orbit)</Title>
         </Show>
